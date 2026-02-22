@@ -1,0 +1,16 @@
+index.html
+<!DOCTYPE html>
+<html>
+<head>
+  <title>My Free Website</title>
+  <style>
+    body { font-family: Arial; text-align: center; background: #f4f4f4; }
+    h1 { color: #333; }
+    p { color: #555; }
+  </style>
+</head>
+<body>
+  <h1>Welcome to My Website 🚀</h1>
+  <p>This website is 100% free!</p>
+</body>
+</html>
